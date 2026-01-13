@@ -3,7 +3,7 @@
 ## 👋 Olá! Eu sou Giovana Alves
 
 🎓 Estudante de Sistemas de Informação  
-💻 Iniciando meus estudos em programação e desenvolvimento de software
+💻 Iniciando meus estudos em programação e desenvolvimento de software  
 📚 Atualmente aprendendo: C, Git/GitHub, fundamentos da computação e desenvolvimento web full stack
 
 🚀 Este GitHub será usado para:
